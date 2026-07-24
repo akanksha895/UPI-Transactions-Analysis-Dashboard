@@ -158,11 +158,11 @@ During the development of this project, the following challenges were addressed:
 
 ### Transaction Overview
 
-![Transaction Overview](https://github.com/Sameer0166/UPI-Transactions-Analysis-Dashboard/blob/main/Page%201.png)
+![Transaction Overview](https://github.com/akanksha895/UPI-Transactions-Analysis-Dashboard/blob/main/Page%201.png)
 
 ### Banking Analysis
 
-![Banking Analysis](https://github.com/Sameer0166/UPI-Transactions-Analysis-Dashboard/blob/main/Page%202.png)
+![Banking Analysis](https://github.com/akanksha895/UPI-Transactions-Analysis-Dashboard/blob/main/Page%202.png)
 
 ---
 
@@ -198,14 +198,13 @@ Possible future enhancements include:
 
 ## Author
 
-**MOHD SAMEER PASHA**
+**CHELIKA AKANKSHA**
 
 B.Tech Computer Science & Engineering
 
 Aspiring Data Analyst | Power BI Developer
 
-GitHub: https://github.com/Sameer0166
-
+GitHub: https://github.com/akanksha895
 ---
 
 ⭐ If you found this project useful, consider giving this repository a star.
